@@ -2,7 +2,7 @@
 
 [Buka dashboard](https://datastudio.google.com/reporting/8f7bdb1e-5663-4823-a1cc-84694f157ec9)
 
-![Dashboard](olist (1).png)
+![Dashboard](olist.png)
 
 ## Pesan Utama
 Keterlambatan kirim berkaitan dengan rating yang lebih rendah.
